@@ -18,6 +18,12 @@ price history and positions. Every game is verified against the official final s
 before it is published, and the pipeline reports anything missing instead of
 publishing incomplete data.
 
+**[Football Match Statistics](https://github.com/straledev/statistika-utakmica)** · Java, Swing, MySQL, Sockets
+Client–server desktop app for recording football match reports: team statistics and
+per-player statistics for both sides, with derived metrics such as total goals and shot
+accuracy. Multithreaded server, a generic JDBC data layer and transactional system operations
+(Template Method). Software Design course project at FON, built with the SILAB method. *In progress.*
+
 ## Tools
 
 Python · Pandas · NumPy · scikit-learn · Java · SQL · Git
